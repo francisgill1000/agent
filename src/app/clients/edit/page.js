@@ -10,7 +10,7 @@ import { cities, countries } from "@/lib/dropdowns";
 import { useRouter } from 'next/navigation';
 import { ChevronLeft } from "lucide-react";
 
-import { useSearchParams } from "next/navigation";
+// import { useSearchParams } from "next/navigation";
 
 
 let defaultPayload = {
@@ -29,8 +29,8 @@ let options = {
 };
 
 const Create = () => {
-    const searchParams = useSearchParams();
-    const id = searchParams.get("id"); // <-- GET ID HERE
+    // const searchParams = useSearchParams();
+    const id = 0; // <-- GET ID HERE
     const [open, setOpen] = useState(false);
     const [globalError, setGlobalError] = useState(null);
     const [loading, setLoading] = useState(false);
