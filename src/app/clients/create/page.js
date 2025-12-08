@@ -136,7 +136,7 @@ const Create = () => {
                     </div>
                 )}
 
-                <div className="space-y-5  rounded-xl ">
+                <div className="space-y-5  rounded-xl mb-15">
                     <div className="w-full space-y-1">
                         <button onClick={onSubmit} disabled={loading} className="w-full bg-brand-400 text-black font-bold p-3 rounded-full">
                             {loading ? "Saving..." : `Save`}

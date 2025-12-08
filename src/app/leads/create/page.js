@@ -149,7 +149,7 @@ export default function RecordAttendance() {
 
         } catch (error) {
             console.log(error);
-            
+
             setError((error?.response?.data?.message));
         } finally {
             setLoading(false);
@@ -160,7 +160,7 @@ export default function RecordAttendance() {
 
     return (
         <div className="flex-grow space-y-6 overflow-y-auto">
-           
+
 
             {/* <div className="bg-primary p-5 rounded-2xl space-y-5">
                 <div className="flex items-start gap-4">
@@ -298,9 +298,13 @@ export default function RecordAttendance() {
                 </div>
             )}
 
-            <button onClick={onSubmit} className="mt-5 w-full bg-brand-400 text-black font-bold py-4 rounded-lg shadow-lg shadow-brand-400/20 hover:opacity-90 transition-opacity">
-                Save Log
-            </button>
+            <div className="space-y-5  rounded-xl mb-15">
+                <div className="w-full space-y-1">
+                    <button onClick={onSubmit} disabled={loading} className="w-full bg-brand-400 text-black font-bold p-3 rounded-full">
+                        {loading ? "Saving..." : `Save`}
+                    </button>
+                </div>
+            </div>
         </div>
     );
 }

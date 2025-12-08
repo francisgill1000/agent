@@ -20,7 +20,7 @@ export default function LeadItem({ item, onEdit, onDelete }) {
     }, [open]);
 
     return (
-        <div className={`${leadStatusClass[item?.status].border} rounded-xl overflow-hidden border-l-4 transition-all`}
+        <div className={`${leadStatusClass[item?.status].border} bg-primary p-1 rounded-xl overflow-hidden border-l-4 transition-all`}
             onClick={() => setOpen(!open)}
             style={{ borderColor: leadStatusClass[item?.status]?.border }}
         >
@@ -84,14 +84,17 @@ export default function LeadItem({ item, onEdit, onDelete }) {
                             <p><strong>Notes:</strong> {item?.notes ?? "No notes available"}</p>
                         </div>
 
-                        {/* ⭐ NEW SOURCE FIELD */}
                         <div className="flex items-center gap-3">
                             <span className="material-symbols-outlined text-brand-400">share</span>
                             <p><strong>Source:</strong> {item?.source ?? "N/A"}</p>
                         </div>
 
+                        <div className="flex items-center gap-3">
+                            <span className="material-symbols-outlined text-brand-400">place</span>
+                            <p>{item?.address ?? "N/A"}</p>
+                        </div>
 
-                        {/* ⭐ ATTACHMENTS (Indexed Array Support) */}
+
                         <div className="flex items-start gap-3 col-span-1 sm:col-span-2">
                             <span className="material-symbols-outlined text-brand-400">attach_file</span>
 
